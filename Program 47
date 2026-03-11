@@ -1,0 +1,23 @@
+class myStack:
+    def __init__(self, n):
+        self.size = n
+        self.arr = []
+    
+    def push(self, x):
+        if len(self.arr) < self.size:
+            self.arr.append(x)
+
+    def pop(self):
+        if len(self.arr) > 0:
+            self.arr.pop()
+
+    def peek(self):
+        if len(self.arr) > 0:
+            return self.arr[-1]
+        return -1
+
+    def isEmpty(self):
+        return len(self.arr) == 0
+
+    def isFull(self):
+        return len(self.arr) == self.size
